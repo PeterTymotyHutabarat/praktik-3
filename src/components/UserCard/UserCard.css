@@ -1,0 +1,61 @@
+.user-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #fff;
+}
+
+.user-card .avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+
+.user-name {
+  margin: 6px 0 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.user-email {
+  color: #555;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.user-nim {
+  color: #777;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+.user-kelas {
+  color: #3f3b3b;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+/* Tombol edit foto */
+.user-card input[type="file"] {
+  display: none;
+}
+
+.edit-btn {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background-color: #0056b3;
+}
